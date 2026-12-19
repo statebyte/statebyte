@@ -32,9 +32,9 @@ I design, build and operate digital products: API contracts, interfaces, infrast
 
 | Project | |
 |:--|:--|
+| [**Respawn**](https://respawn.anytecture.com) | messenger |
 | [**AdminService.Cloud**](https://adminservice.cloud) | cloud admin service |
 | **AI Testing Platform** | AI-powered QA |
-| [**Respawn**](https://respawn.anytecture.com) | messenger |
 | **UAV team simulator** | 🏅 patented |
 
 </td>
