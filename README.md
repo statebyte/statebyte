@@ -45,6 +45,8 @@ I design, build and operate digital products: API contracts, interfaces, infrast
 
 I love open source: I build in the open and give back whenever I can.
 
+I’m a contributor to [Plugify](https://github.com/untrustedmodders/plugify), a modern C++ plugin manager with multi-language support developed by [UntrustedModders](https://github.com/untrustedmodders).
+
 | Repository | What it does | |
 |:--|:--|:--|
 | [**asc-daemon**](https://github.com/AdminServiceCloud/asc-daemon) | Modern Linux CLI utility for application runtime management, part of [AdminService.Cloud](https://adminservice.cloud) | ![Rust](https://img.shields.io/badge/Rust-1e1b2e?style=flat-square&logo=rust&logoColor=A78BFA) |
